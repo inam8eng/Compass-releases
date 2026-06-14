@@ -2,7 +2,7 @@
 
 # Compass — Release Feed
 
-**Download the latest Compass build below. Source code lives in a separate private repo.**
+**Compass is sold on Gumroad. This public repo is only the update feed installed apps check to detect new versions. Source code lives in a separate private repo.**
 
 [![Latest release](https://img.shields.io/github/v/release/inam8eng/Compass-releases?label=latest&color=6d5dfc)](https://github.com/inam8eng/Compass-releases/releases/latest)
 
@@ -12,11 +12,9 @@
 
 ## Get Compass
 
-👉 **[Download the latest release](https://github.com/inam8eng/Compass-releases/releases/latest)**
+👉 **[Get Compass on Gumroad](https://inamach.gumroad.com/l/Compass)** — one payment, 2 devices, free updates.
 
-Grab `Compass_vX.Y.Z_Windows.zip`, unzip, open the Compass folder and run `Compass.exe`.
-
-You need a license key to activate — [get one on Gumroad](https://inamach.gumroad.com/l/Compass). One payment, 2 devices, free updates.
+After purchase, download the Compass zip from your Gumroad library, unzip it, open the Compass folder and run `Compass.exe`. Your license key activates the app.
 
 ## What is Compass?
 
@@ -24,13 +22,13 @@ Compass is a **local-first goal & task tracker you build for yourself**. Drag bl
 
 ## What is this repo?
 
-This is the **public release distribution channel** for Compass. Installed apps check this repo on launch to detect updates. The source code is private.
+This is the **public update feed** for Compass. Installed apps check this repo on launch to detect updates. The app is sold on Gumroad and the source code is private — neither is hosted here.
 
 ## Automatic updates
 
 1. Compass checks this repo silently when it starts.
-2. When a new version exists, the app shows an **"Update available"** message with a Download button.
-3. Click it, land here, download the new zip, replace your Compass folder — your license stays activated.
+2. When a new version exists, the app shows an **"Update available"** message and opens this page.
+3. Download the new version from your Gumroad library and replace your Compass folder — your license stays activated.
 
 ## Support
 
